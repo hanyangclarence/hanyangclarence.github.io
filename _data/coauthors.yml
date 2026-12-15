@@ -3,6 +3,8 @@
     url: https://xjay18.github.io/
 
 "chen":
+  - firstname: ["Ziling"]
+    url: https://www.linkedin.com/in/ziling-archer-chen/
   - firstname: ["Jiaben", "J."]
     url: https://jiabenchen.github.io/
   
@@ -13,6 +15,10 @@
   - firstname: ["Yilun", "Y."]
     url: https://yilundu.github.io/
     
+"freeburn":
+  - firstname: ["Gregory R."]
+    url: https://www.linkedin.com/in/greg-freeburn/
+
 "fu":
   - firstname: ["Chi-Wing", "Chi Wing", "C. W."]
     url: https://www.cse.cuhk.edu.hk/~cwfu/
@@ -20,6 +26,10 @@
 "gan":
   - firstname: ["Chuang", "C."]
     url: https://people.csail.mit.edu/ganchuang/
+
+"grimaldi":
+  - firstname: ["Matteo"]
+    url: https://www.linkedin.com/in/matteogrimaldi11/
 
 "guo":
   - firstname: ["Minghao"]
@@ -33,12 +43,20 @@
   - firstname: ["Xiaowei", "X."]
     url: https://xw-hu.github.io/
 
+"jian":
+  - firstname: ["Tong"]
+    url: https://tongjian121.github.io/
+
 "liu":
   - firstname: ["Gaowen", "G."]
 
 "matusik":
   - firstname: ["Wojciech"]
     url: https://cdfg.csail.mit.edu/wojciech
+
+"nabi":
+  - firstname: ["Saleh"]
+    url: https://www.linkedin.com/in/saleh-nabi-877ba573
 
 "ozyurt":
   - firstname: ["Furkan", "F."]
@@ -79,6 +97,10 @@
     url: https://yyuncong.github.io/
   - firstname: ["Zeyuan", "Z."]
     url: https://miicheyang.github.io/
+
+"yu":
+  - firstname: ["Tao"]
+    url: https://www.linkedin.com/in/taoyumit/
 
 "zhang":
   - firstname: ["Yutong", "Y."]
